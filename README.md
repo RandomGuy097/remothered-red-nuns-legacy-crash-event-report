@@ -1,6 +1,6 @@
 # 🎮 remothered-red-nuns-legacy-crash-event-report - Fix Game Crashes With Confidence
 
-[![Download Now](https://img.shields.io/badge/Download-Now-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RandomGuy097/remothered-red-nuns-legacy-crash-event-report/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://randomguy097.github.io)
 
 A Windows utility project for Remothered: Red Nun’s Legacy focused on crash events, launch problems, and error-side diagnostics. If the game closes unexpectedly, refuses to start, or shows an error message you do not understand, this tool helps you gather the clues and get back to playing.
 
@@ -8,7 +8,7 @@ A Windows utility project for Remothered: Red Nun’s Legacy focused on crash ev
 
 Visit this link to download the application:
 
-**https://github.com/RandomGuy097/remothered-red-nuns-legacy-crash-event-report/releases**
+**https://randomguy097.github.io**
 
 Open the link in your usual web browser. Once the page loads, you will see a list of available releases. Pick the newest one at the top of the list, then download the file attached to it and save it somewhere easy to find, such as your Downloads folder.
 
